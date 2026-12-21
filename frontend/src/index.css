@@ -1,0 +1,11 @@
+
+@import "./styles/theme.css";
+@import "./styles/fonts.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+
+/* Professional form controls added for the CMS/registration flow without changing the existing visual language. */
+.goonj-input{width:100%;border:1px solid #e5e7eb;border-radius:.75rem;padding:.8rem 1rem;outline:none;background:#fff;transition:.2s}
+.goonj-input:focus{border-color:#9333ea;box-shadow:0 0 0 3px rgba(147,51,234,.12)}
